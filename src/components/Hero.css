@@ -409,7 +409,8 @@
     }
   }
 
-  /* A glint sweeps the name panel. */
+  /* A glint sweeps the name panel. It rests off the left edge, out of sight, because the
+     pause button removes the animation. */
   .hero-name::after {
     content: '';
     position: absolute;
@@ -417,13 +418,14 @@
     width: 26%;
     background: color-mix(in srgb, var(--white) 26%, transparent);
     pointer-events: none;
+    transform: translateX(-220%) skewX(-22deg);
     animation: name-glint 7s ease-in infinite;
   }
 
   @keyframes name-glint {
     0%,
     78% {
-      transform: translateX(-160%) skewX(-22deg);
+      transform: translateX(-220%) skewX(-22deg);
     }
     100% {
       transform: translateX(520%) skewX(-22deg);
