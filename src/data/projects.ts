@@ -53,20 +53,20 @@ export const projects: Project[] = [
   {
     slug: 'ufc-fight-analytics',
     name: 'UFC Fight Analytics',
-    status: 'Side project',
+    status: 'Live',
     highlights: [
-      'End-to-end fight predictor: about 71% accuracy and 0.80 AUC on held-out fights',
-      'Web scraping pipeline for historical results, fighter profiles and per-fight stats',
-      'In real-world testing against live UFC events',
+      'Picks the winner in about 62% of 4,845 past fights, each predicted using only earlier results',
+      'Updates itself twice a week: fetches results, retrains, predicts upcoming cards and republishes the site',
+      'Compares its picks with live sportsbook odds and shows every hit and miss',
     ],
-    stack: ['Python', 'scikit-learn', 'pandas', 'Streamlit'],
-    liveUrl: null,
+    stack: ['Python', 'scikit-learn', 'Next.js', 'TypeScript', 'GitHub Actions'],
+    liveUrl: 'https://fight-analytics-picks.vercel.app',
     codeUrl: 'https://github.com/j-mckiern/ufc-fight-analytics',
     image: {
       src: '/projects/ufc-matchup-1120.webp',
       srcSet: '/projects/ufc-matchup-560.webp 560w, /projects/ufc-matchup-1120.webp 1120w',
-      alt: 'The UFC Fight Analytics matchup predictor: Conor McGregor vs Max Holloway at welterweight, with Max Holloway as the predicted winner at 76.1% confidence.',
-      focus: '50% 100%',
+      alt: 'The UFC Fight Analytics matchup page: Ilia Topuria at 28% in red against Islam Makhachev at 72% in blue.',
+      focus: '50% 0%',
     },
   },
   {
